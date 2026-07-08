@@ -1,0 +1,74 @@
+# Maven build output
+target/
+*.class
+
+# Keep target folders inside src if ever needed
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Runtime / temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Environment files / secrets
+.env
+.env.*
+*.local
+application-local.yml
+application-local.yaml
+application-dev.yml
+application-dev.yaml
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse / STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Maven wrapper generated files
+.mvn/wrapper/maven-wrapper.jar
+
+# Test / coverage reports
+coverage/
+*.exec
+jacoco.exec
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
